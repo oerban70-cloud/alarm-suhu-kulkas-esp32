@@ -1,7 +1,7 @@
 /*
  * Alarm Suhu Kulkas - ESP32 + DS18B20 + OLED + buzzer
  *
- * Video YouTube (Short): link menyusul setelah upload
+ * Video YouTube (Short): https://youtube.com/shorts/uASBNj57pkk
  * Channel: Sagalana - https://www.youtube.com/@sagalana8347
  * Repo: https://github.com/oerban70-cloud/alarm-suhu-kulkas-esp32
  *
