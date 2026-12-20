@@ -4,7 +4,7 @@ Kulkas tidak dingin diam-diam itu yang berbahaya: makanan bisa
 berjam-jam hangat sebelum ketahuan. Alat ini memantau suhu ruang
 kulkas terus-menerus dan membunyikan alarm sebelum makanan basi.
 
-Video YouTube (Short): link menyusul setelah upload
+Video YouTube (Short): https://youtube.com/shorts/uASBNj57pkk
 Channel: Sagalana — https://www.youtube.com/@sagalana8347
 
 ## Cara kerja
