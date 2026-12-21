@@ -5,6 +5,7 @@ berjam-jam hangat sebelum ketahuan. Alat ini memantau suhu ruang
 kulkas terus-menerus dan membunyikan alarm sebelum makanan basi.
 
 Video YouTube (Short): https://youtube.com/shorts/uASBNj57pkk
+Video tutorial lengkap: https://www.youtube.com/watch?v=gNvYdiyHAfA
 Channel: Sagalana — https://www.youtube.com/@sagalana8347
 
 ## Cara kerja
